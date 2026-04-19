@@ -1,0 +1,57 @@
+>> [SYSTEM] Bypassed CVE-2025-32434 check to allow loading legacy .bin model.
+Using device: cuda
+
+[SETUP] Loading TEACHER Model (Frozen)...
+[SETUP] Loading STUDENT Model...
+[SETUP] Loading Dataset...
+
+========================================
+PHASE 1: BASELINE (Teacher) EVALUATION
+========================================
+  Result: Accuracy: 91.9240% | Time: 0:02:10
+>> TEACHER ACCURACY: 91.9240%
+
+PHASE 2: INJECTING GLOBAL LAYERNORM INTO STUDENT
+>> Replacing LayerNorm layers with GradualGlobalLayerNorm...
+>> Successfully replaced 25 LayerNorm modules.
+
+[DEBUG] Verifying initial statistics for 2 random layers:
+  LN Layer 0: Mean=0.0000, Var=1.0000
+  LN Layer 1: Mean=0.0000, Var=1.0000
+
+Training for 20 epochs.
+
+PHASE 3: TRANSITION DISTILLATION (Alpha 0.0 -> 1.0)
+  Result: Accuracy: 91.9560% | Time: 0:02:22
+  [SAVING] Model saved to ./imdb_distilled_layernorm/best_model
+  Result: Accuracy: 91.4880% | Time: 0:02:21
+  Result: Accuracy: 91.8400% | Time: 0:02:21
+  Result: Accuracy: 90.8480% | Time: 0:02:21
+  Result: Accuracy: 92.0320% | Time: 0:02:21
+  [SAVING] Model saved to ./imdb_distilled_layernorm/best_model
+  Result: Accuracy: 92.1080% | Time: 0:02:21
+  [SAVING] Model saved to ./imdb_distilled_layernorm/best_model
+  Result: Accuracy: 92.1880% | Time: 0:02:21
+  [SAVING] Model saved to ./imdb_distilled_layernorm/best_model
+  Result: Accuracy: 91.8640% | Time: 0:02:21
+  Result: Accuracy: 91.8040% | Time: 0:02:22
+  Result: Accuracy: 65.7120% | Time: 0:02:21
+
+PHASE 4: STABLE DISTILLATION (Alpha FIXED 1.0)
+  Result: Accuracy: 91.5840% | Time: 0:02:22
+  Result: Accuracy: 91.8000% | Time: 0:02:21
+  Result: Accuracy: 91.9400% | Time: 0:02:22
+  Result: Accuracy: 91.9840% | Time: 0:02:22
+  Result: Accuracy: 91.9880% | Time: 0:02:22
+  Result: Accuracy: 91.9720% | Time: 0:02:22
+  Result: Accuracy: 92.2680% | Time: 0:02:21
+  [SAVING] Model saved to ./imdb_distilled_layernorm/best_model
+  Result: Accuracy: 91.9840% | Time: 0:02:22
+  Result: Accuracy: 92.2600% | Time: 0:02:22
+  Result: Accuracy: 92.2640% | Time: 0:02:21
+
+========================================
+PHASE 5: FINAL EVALUATION
+  Result: Accuracy: 92.2640% | Time: 0:02:22
+  [SAVING] Model saved to ./imdb_distilled_layernorm/final_model
+Teacher: 91.9240% | Best Student: 92.2680% | Final: 92.2640%

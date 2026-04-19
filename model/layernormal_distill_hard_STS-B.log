@@ -1,0 +1,31 @@
+>> [SYSTEM] Bypassed CVE-2025-32434 check to allow loading legacy .bin model.
+Using device: cuda
+
+[SETUP] Loading TEACHER Model (Frozen)...
+[SETUP] Loading STUDENT Model...
+[SETUP] Loading GLUE STS-B Dataset...
+  Result: Pearson Score: 0.8905 | Time: 0:00:05
+>> TEACHER PEARSON SCORE: 0.8905
+>> Replacing LayerNorm layers with GradualGlobalLayerNorm...
+  Result: Pearson Score: 0.8884 | Time: 0:00:05
+  Result: Pearson Score: 0.8896 | Time: 0:00:05
+  Result: Pearson Score: 0.8931 | Time: 0:00:05
+  Result: Pearson Score: 0.8904 | Time: 0:00:05
+  Result: Pearson Score: 0.8911 | Time: 0:00:06
+  Result: Pearson Score: 0.8906 | Time: 0:00:05
+  Result: Pearson Score: 0.8893 | Time: 0:00:05
+  Result: Pearson Score: 0.8886 | Time: 0:00:05
+  Result: Pearson Score: 0.8818 | Time: 0:00:06
+  Result: Pearson Score: 0.7139 | Time: 0:00:05
+  Result: Pearson Score: 0.8698 | Time: 0:00:05
+  Result: Pearson Score: 0.8724 | Time: 0:00:05
+  Result: Pearson Score: 0.8756 | Time: 0:00:05
+  Result: Pearson Score: 0.8770 | Time: 0:00:05
+  Result: Pearson Score: 0.8806 | Time: 0:00:05
+  Result: Pearson Score: 0.8805 | Time: 0:00:05
+  Result: Pearson Score: 0.8814 | Time: 0:00:05
+  Result: Pearson Score: 0.8818 | Time: 0:00:05
+  Result: Pearson Score: 0.8803 | Time: 0:00:05
+  Result: Pearson Score: 0.8827 | Time: 0:00:05
+  Result: Pearson Score: 0.8827 | Time: 0:00:05
+Teacher Pearson: 0.8905 | Best Student: 0.8931 | Final: 0.8827

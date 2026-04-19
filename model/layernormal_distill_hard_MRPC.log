@@ -1,0 +1,31 @@
+>> [SYSTEM] Bypassed CVE-2025-32434 check to allow loading legacy .bin model.
+Using device: cuda
+
+[SETUP] Loading TEACHER Model (Frozen)...
+[SETUP] Loading STUDENT Model...
+[SETUP] Loading GLUE MRPC Dataset...
+  Result: Acc: 0.8775 | F1: 0.9135 | Time: 0:00:02
+>> TEACHER F1 SCORE: 0.9135
+>> Replacing LayerNorm layers with GradualGlobalLayerNorm...
+  Result: Acc: 0.8627 | F1: 0.9044 | Time: 0:00:02
+  Result: Acc: 0.8578 | F1: 0.8990 | Time: 0:00:02
+  Result: Acc: 0.8652 | F1: 0.9030 | Time: 0:00:02
+  Result: Acc: 0.8554 | F1: 0.8998 | Time: 0:00:02
+  Result: Acc: 0.8456 | F1: 0.8927 | Time: 0:00:02
+  Result: Acc: 0.8725 | F1: 0.9094 | Time: 0:00:02
+  Result: Acc: 0.8505 | F1: 0.8985 | Time: 0:00:02
+  Result: Acc: 0.8554 | F1: 0.9012 | Time: 0:00:02
+  Result: Acc: 0.8358 | F1: 0.8889 | Time: 0:00:02
+  Result: Acc: 0.6838 | F1: 0.8122 | Time: 0:00:02
+  Result: Acc: 0.8162 | F1: 0.8700 | Time: 0:00:02
+  Result: Acc: 0.8333 | F1: 0.8840 | Time: 0:00:02
+  Result: Acc: 0.8407 | F1: 0.8866 | Time: 0:00:02
+  Result: Acc: 0.8554 | F1: 0.8967 | Time: 0:00:02
+  Result: Acc: 0.8627 | F1: 0.9028 | Time: 0:00:02
+  Result: Acc: 0.8554 | F1: 0.8963 | Time: 0:00:02
+  Result: Acc: 0.8505 | F1: 0.8946 | Time: 0:00:02
+  Result: Acc: 0.8480 | F1: 0.8924 | Time: 0:00:02
+  Result: Acc: 0.8505 | F1: 0.8950 | Time: 0:00:02
+  Result: Acc: 0.8480 | F1: 0.8946 | Time: 0:00:02
+  Result: Acc: 0.8480 | F1: 0.8946 | Time: 0:00:02
+Teacher F1: 0.9135 | Best Student F1: 0.9094 | Final F1: 0.8946

@@ -1,0 +1,54 @@
+Using device: cuda
+
+[SETUP] Loading Models...
+[SETUP] Loading MRPC Dataset...
+
+========================================
+PHASE 1: BASELINE (Teacher)
+========================================
+  Accuracy: 0.8775 | F1: 0.9135
+
+>> TEACHER ACC: 0.8775 | F1: 0.9135
+>> Injecting Custom Attention Layers...
+>> Injected 12 layers.
+  Epoch 1 Summary: Avg Loss: 0.0887
+  Accuracy: 0.8382 | F1: 0.8866
+  --> New Best Model! Saving to ./mrpc_distilled_model/best_model
+saving model to ./mrpc_distilled_model/best_model
+  Epoch 2 Summary: Avg Loss: 0.0946
+  Accuracy: 0.8358 | F1: 0.8806
+  Epoch 3 Summary: Avg Loss: 0.0957
+  Accuracy: 0.8382 | F1: 0.8900
+  Epoch 4 Summary: Avg Loss: 0.0871
+  Accuracy: 0.8480 | F1: 0.8942
+  --> New Best Model! Saving to ./mrpc_distilled_model/best_model
+saving model to ./mrpc_distilled_model/best_model
+  Epoch 5 Summary: Avg Loss: 0.0876
+  Accuracy: 0.8676 | F1: 0.9069
+  --> New Best Model! Saving to ./mrpc_distilled_model/best_model
+saving model to ./mrpc_distilled_model/best_model
+  Epoch 6 Summary: Avg Loss: 0.0791
+  Accuracy: 0.8505 | F1: 0.8982
+  Epoch 7 Summary: Avg Loss: 0.0718
+  Accuracy: 0.8701 | F1: 0.9088
+  --> New Best Model! Saving to ./mrpc_distilled_model/best_model
+saving model to ./mrpc_distilled_model/best_model
+  Epoch 8 Summary: Avg Loss: 0.0617
+  Accuracy: 0.8529 | F1: 0.8997
+  Epoch 9 Summary: Avg Loss: 0.0560
+  Accuracy: 0.8652 | F1: 0.9063
+  Epoch 10 Summary: Avg Loss: 0.0538
+  Accuracy: 0.8652 | F1: 0.9060
+
+========================================
+PHASE 5: FINAL EVALUATION
+========================================
+  Accuracy: 0.8652 | F1: 0.9060
+saving model to ./mrpc_distilled_model/final_model
+
+############################################################
+MRPC DISTILLATION RESULTS (Accuracy / F1):
+1. Teacher (Baseline):    Acc: 0.8775 | F1: 0.9135
+2. Student (Best Checkpt):Acc: 0.8701
+3. Student (Final Epoch): Acc: 0.8652 | F1: 0.9060
+############################################################

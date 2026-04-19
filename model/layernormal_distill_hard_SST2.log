@@ -1,0 +1,31 @@
+>> [SYSTEM] Bypassed CVE-2025-32434 check to allow loading legacy .bin model.
+Using device: cuda
+
+[SETUP] Loading TEACHER Model (Frozen)...
+[SETUP] Loading STUDENT Model...
+[SETUP] Loading GLUE SST-2 Dataset...
+  Result: Accuracy: 0.9243 | Time: 0:00:01
+>> TEACHER ACCURACY SCORE: 0.9243
+>> Replacing LayerNorm layers with GradualGlobalLayerNorm...
+  Result: Accuracy: 0.9174 | Time: 0:00:01
+  Result: Accuracy: 0.9128 | Time: 0:00:01
+  Result: Accuracy: 0.9243 | Time: 0:00:01
+  Result: Accuracy: 0.9232 | Time: 0:00:01
+  Result: Accuracy: 0.9278 | Time: 0:00:01
+  Result: Accuracy: 0.9232 | Time: 0:00:01
+  Result: Accuracy: 0.9106 | Time: 0:00:01
+  Result: Accuracy: 0.9209 | Time: 0:00:01
+  Result: Accuracy: 0.9140 | Time: 0:00:01
+  Result: Accuracy: 0.8257 | Time: 0:00:01
+  Result: Accuracy: 0.9060 | Time: 0:00:01
+  Result: Accuracy: 0.9083 | Time: 0:00:01
+  Result: Accuracy: 0.9002 | Time: 0:00:01
+  Result: Accuracy: 0.9048 | Time: 0:00:01
+  Result: Accuracy: 0.9083 | Time: 0:00:01
+  Result: Accuracy: 0.9128 | Time: 0:00:01
+  Result: Accuracy: 0.9128 | Time: 0:00:01
+  Result: Accuracy: 0.9117 | Time: 0:00:01
+  Result: Accuracy: 0.9117 | Time: 0:00:01
+  Result: Accuracy: 0.9174 | Time: 0:00:01
+  Result: Accuracy: 0.9174 | Time: 0:00:01
+Teacher Accuracy: 0.9243 | Best Student: 0.9278 | Final: 0.9174

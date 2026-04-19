@@ -1,0 +1,50 @@
+Using device: cuda
+
+[SETUP] Loading Models...
+[SETUP] Loading SST-2 Dataset...
+
+========================================
+PHASE 1: BASELINE (Teacher)
+========================================
+  Accuracy: 0.9243
+
+>> TEACHER ACCURACY: 0.9243
+>> Injecting Custom Attention Layers...
+>> Injected 12 layers.
+  Epoch 1 Summary: Avg Loss: 0.0617
+  Accuracy: 0.9163
+  --> New Best Model! Saving to ./sst2_distilled_model/best_model
+saving model to ./sst2_distilled_model/best_model
+  Epoch 2 Summary: Avg Loss: 0.1089
+  Accuracy: 0.9071
+  Epoch 3 Summary: Avg Loss: 0.0866
+  Accuracy: 0.9163
+  Epoch 4 Summary: Avg Loss: 0.0635
+  Accuracy: 0.9117
+  Epoch 5 Summary: Avg Loss: 0.0485
+  Accuracy: 0.9071
+  Epoch 6 Summary: Avg Loss: 0.0406
+  Accuracy: 0.9140
+  Epoch 7 Summary: Avg Loss: 0.0309
+  Accuracy: 0.9140
+  Epoch 8 Summary: Avg Loss: 0.0238
+  Accuracy: 0.9163
+  Epoch 9 Summary: Avg Loss: 0.0200
+  Accuracy: 0.9197
+  --> New Best Model! Saving to ./sst2_distilled_model/best_model
+saving model to ./sst2_distilled_model/best_model
+  Epoch 10 Summary: Avg Loss: 0.0174
+  Accuracy: 0.9186
+
+========================================
+PHASE 5: FINAL EVALUATION
+========================================
+  Accuracy: 0.9186
+saving model to ./sst2_distilled_model/final_model
+
+############################################################
+SST-2 DISTILLATION RESULTS (Accuracy):
+1. Teacher (Baseline):    0.9243
+2. Student (Best Checkpt):0.9197
+3. Student (Final Epoch): 0.9186
+############################################################

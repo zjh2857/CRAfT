@@ -1,0 +1,58 @@
+Using device: cuda
+
+[SETUP] Loading Models...
+[SETUP] Loading Full IMDB Dataset...
+
+========================================
+PHASE 1: BASELINE (Teacher)
+========================================
+  Accuracy: 0.9192
+
+>> TEACHER ACCURACY: 0.9192
+>> Injecting Custom Attention Layers...
+>> Injected 12 layers.
+  Epoch 1 Summary: Avg Loss: 0.2223
+  Accuracy: 0.9128
+  --> New Best Model! Saving to ./imdb_distilled_model/best_model
+saving model to ./imdb_distilled_model/best_model
+  Epoch 2 Summary: Avg Loss: 0.1483
+  Accuracy: 0.9129
+  --> New Best Model! Saving to ./imdb_distilled_model/best_model
+saving model to ./imdb_distilled_model/best_model
+  Epoch 3 Summary: Avg Loss: 0.1092
+  Accuracy: 0.9144
+  --> New Best Model! Saving to ./imdb_distilled_model/best_model
+saving model to ./imdb_distilled_model/best_model
+  Epoch 4 Summary: Avg Loss: 0.0926
+  Accuracy: 0.9134
+  Epoch 5 Summary: Avg Loss: 0.0815
+  Accuracy: 0.9104
+  Epoch 6 Summary: Avg Loss: 0.0700
+  Accuracy: 0.9177
+  --> New Best Model! Saving to ./imdb_distilled_model/best_model
+saving model to ./imdb_distilled_model/best_model
+  Epoch 7 Summary: Avg Loss: 0.0562
+  Accuracy: 0.9179
+  --> New Best Model! Saving to ./imdb_distilled_model/best_model
+saving model to ./imdb_distilled_model/best_model
+  Epoch 8 Summary: Avg Loss: 0.0432
+  Accuracy: 0.9216
+  --> New Best Model! Saving to ./imdb_distilled_model/best_model
+saving model to ./imdb_distilled_model/best_model
+  Epoch 9 Summary: Avg Loss: 0.0351
+  Accuracy: 0.9202
+  Epoch 10 Summary: Avg Loss: 0.0294
+  Accuracy: 0.9215
+
+========================================
+PHASE 5: FINAL EVALUATION
+========================================
+  Accuracy: 0.9215
+saving model to ./imdb_distilled_model/final_model
+
+############################################################
+IMDB DISTILLATION RESULTS (Accuracy):
+1. Teacher (Baseline):    0.9192
+2. Student (Best Checkpt):0.9216
+3. Student (Final Epoch): 0.9215
+############################################################

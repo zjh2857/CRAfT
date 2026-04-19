@@ -1,0 +1,56 @@
+Using device: cuda
+
+[SETUP] Loading Models...
+[SETUP] Loading STS-B Dataset...
+
+========================================
+PHASE 1: BASELINE (Teacher)
+========================================
+  Pearson: 0.8905 | Spearman: 0.8873
+
+>> TEACHER PEARSON: 0.8905
+>> Injecting Custom Attention Layers...
+>> Injected 12 layers.
+  Epoch 1 Summary: Avg Loss: 0.1953
+  Pearson: 0.8870 | Spearman: 0.8838
+  --> New Best Model! Saving to ./stsb_distilled_model/best_model
+saving model to ./stsb_distilled_model/best_model
+  Epoch 2 Summary: Avg Loss: 0.2056
+  Pearson: 0.8891 | Spearman: 0.8852
+  --> New Best Model! Saving to ./stsb_distilled_model/best_model
+saving model to ./stsb_distilled_model/best_model
+  Epoch 3 Summary: Avg Loss: 0.1791
+  Pearson: 0.8895 | Spearman: 0.8864
+  --> New Best Model! Saving to ./stsb_distilled_model/best_model
+saving model to ./stsb_distilled_model/best_model
+  Epoch 4 Summary: Avg Loss: 0.1637
+  Pearson: 0.8863 | Spearman: 0.8829
+  Epoch 5 Summary: Avg Loss: 0.1532
+  Pearson: 0.8892 | Spearman: 0.8858
+  Epoch 6 Summary: Avg Loss: 0.1403
+  Pearson: 0.8912 | Spearman: 0.8875
+  --> New Best Model! Saving to ./stsb_distilled_model/best_model
+saving model to ./stsb_distilled_model/best_model
+  Epoch 7 Summary: Avg Loss: 0.1241
+  Pearson: 0.8909 | Spearman: 0.8873
+  Epoch 8 Summary: Avg Loss: 0.1159
+  Pearson: 0.8915 | Spearman: 0.8874
+  --> New Best Model! Saving to ./stsb_distilled_model/best_model
+saving model to ./stsb_distilled_model/best_model
+  Epoch 9 Summary: Avg Loss: 0.1073
+  Pearson: 0.8912 | Spearman: 0.8870
+  Epoch 10 Summary: Avg Loss: 0.1025
+  Pearson: 0.8903 | Spearman: 0.8864
+
+========================================
+PHASE 5: FINAL EVALUATION
+========================================
+  Pearson: 0.8903 | Spearman: 0.8864
+saving model to ./stsb_distilled_model/final_model
+
+############################################################
+STS-B DISTILLATION RESULTS (Pearson Correlation):
+1. Teacher (Baseline):    0.8905
+2. Student (Best Checkpt):0.8915
+3. Student (Final Epoch): 0.8903
+############################################################
